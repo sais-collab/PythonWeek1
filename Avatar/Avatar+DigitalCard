@@ -15,7 +15,7 @@ powerLevel=input("Enter starting power level(1-10): ")
 stealthRating=int(powerLevel)*5
 shield=100+int(powerLevel)
 TotalPoints=100
-strength=int(input("Strength points: "))
+strength=int(input("Strength points(1-100): "))
 remaining=TotalPoints-strength
 print("Operator: " +codeName)
 print("Faction: "+ faction)
