@@ -1,0 +1,36 @@
+#1. Setting up variables(Storage Boxes)
+name="Sai"
+color="Blue"
+superpower="Flight"
+sport="Basketball"
+dreamCollege="UCB"
+birthYear= "2010"
+currentYear= "2026"
+age=int(currentYear)-int(birthYear)
+
+#Avatar Customizer
+codeName=input("Enter your name: ")
+faction= input("Choose your faction (Cyber/Bio/Steam): ")
+powerLevel=input("Enter starting power level(1-10): ")
+stealthRating=int(powerLevel)*5
+shield=100+int(powerLevel)
+TotalPoints=100
+strength=int(input("Strength points: "))
+remaining=TotalPoints-strength
+print("Operator: " +codeName)
+print("Faction: "+ faction)
+print("Power: " +str(powerLevel))
+print("Stats: Stealth: " +str(stealthRating) + " Shield: " +str(shield))
+print("You have "+str(remaining)+ " points left.")
+
+food= "Chicken"
+#2. Creating the Digital Card
+print("welcome to my Digital Card")
+print("=====================")
+print("My name is "+name)
+print("My favorite color is "+color)
+print("My dream superpower is "+superpower)
+print("My favorite sport is "+sport)
+print("My dream college is "+ dreamCollege)
+print("My favorite food is "+ food)
+print("I am " + str(age) + " years old.")
